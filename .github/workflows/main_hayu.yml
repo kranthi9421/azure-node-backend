@@ -24,8 +24,7 @@ jobs:
           node-version: '24.x'
 
       - name: npm install, build, and test
-        run: |
-          npm install
+        run: npm install
         
 
       - name: Upload artifact for deployment job
